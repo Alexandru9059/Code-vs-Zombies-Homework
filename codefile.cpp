@@ -206,6 +206,15 @@ LL RunSimulation2Human(GameState state, int firstMoveX, int firstMoveY) {
     return state.score;
 }
 
+/*
+    Solution idea:
+        Generate a random position to move Ash to
+        After that move, simulate the game by running two greedy approaches:
+            1. Move to the closest zombie each time and kill it
+            2. Move to the closest human and protect it
+        After each simulation, see which one yields the best result and make your current move the random move from that simulation.
+*/
+
 void Play (GameState &initialState) {
     int bestX = initialState.Ash.getx();
     int bestY = initialState.Ash.gety();
