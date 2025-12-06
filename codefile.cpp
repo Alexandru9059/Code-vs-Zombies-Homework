@@ -170,7 +170,7 @@ LL RunSimulation2Zombie(GameState state, int firstMoveX, int firstMoveY) {
     moveAsh(state, firstMoveX, firstMoveY);
     if (!resolveCollisions(state)) return state.score + state.humans.size() * 1000;
 
-    for (int t = 0; t < 26; t++) {
+    for (int t = 0; t < 25; t++) {
         if (state.zombies.empty()) break;
 
         moveZombies(state);
@@ -191,7 +191,7 @@ LL RunSimulation2Human(GameState state, int firstMoveX, int firstMoveY) {
     moveAsh(state, firstMoveX, firstMoveY);
     if (!resolveCollisions(state)) return state.score + state.humans.size() * 1000;
 
-    for (int t = 0; t < 26; t++) {
+    for (int t = 0; t < 25; t++) {
         if (state.zombies.empty()) break;
 
         moveZombies(state);
